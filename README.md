@@ -23,3 +23,6 @@ pip install -r requirements.txt
 python run_demo.py
 python -m pytest -v
 ```
+
+Tested with Python 3.13.
+
