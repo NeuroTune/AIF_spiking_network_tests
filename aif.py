@@ -16,7 +16,7 @@ ROS = 1 / 7       # synaptic opening per spike
 EE = 55.0         # mV, excitatory reversal
 ECAN = 80.0       # mV, I_CAN reversal
 VTH = 15.0        # mV, threshold
-JEXT = 0.021      # external weight
+JEXT = 0.025      # external weight
 PINPUT = 175.0    # Hz, input rate
 
 
