@@ -1,0 +1,24 @@
+name: container
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Build the image
+        run: docker build -t aif-practice .
+
+      - name: Run the tests inside the container
+        run: docker run --rm aif-practice python -m pytest -v -p no:cacheprovider
+
+      - name: Run the program inside the container
+        run: docker run --rm aif-practice
+
